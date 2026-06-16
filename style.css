@@ -1,0 +1,198 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #2F34E6;
+}
+
+/* NAVIGATION */
+
+nav {
+    background: #2FE63B;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #E62FB1;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #65E62F;
+}
+
+/* HOME */
+
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+.left,
+.right {
+    width: 50%;
+    padding: 20px;
+}
+
+.left img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* TEAM */
+
+.overflow {
+    overflow: auto;
+    padding: 20px;
+}
+
+.card {
+    float: left;
+    width: 22%;
+    margin: 10px;
+    background: #D57F00;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #D57F00;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.clear {
+    clear: both;
+}
+
+/* REGISTER + CONTACT */
+
+.form-box {
+    
+    width: 500px;
+    
+    margin: 40px auto;
+    
+    background: #D57F00;
+    
+    padding: 30px;
+    
+    border-radius: 10px;
+    
+    box-shadow: 0 0 10px #7400D5;
+    
+}
+
+.form-box h2 {
+    
+    text-align: center;
+    
+    color: #D5CC00;
+    
+}
+
+.form-box label {
+    
+    display: block;
+    
+    margin-top: 10px;
+    
+}
+
+.form-box input,
+.form-box select,
+.form-box textarea {
+    
+    width: 100%;
+    
+    padding: 10px;
+    
+    margin-top: 5px;
+    
+    box-sizing: border-box;
+    
+}
+
+.inline label {
+    
+    display: inline;
+    
+    margin-right: 20px;
+    
+}
+
+.inline input {
+    
+    width: auto;
+    
+}
+
+button {
+    
+    width: 100%;
+    
+    padding: 12px;
+    
+    margin-top: 20px;
+    
+    background: #2FDDE6;
+    
+    color: #E6952F;
+    
+    border: none;
+    
+    cursor: pointer;
+    
+}
+
+button:hover {
+    
+    background: #7a2d00;
+    
+}
+
+textarea {
+    
+    height: 120px;
+    
+}
+
+/* MOBILE */
+
+@media(max-width:768px) {
+    
+    .container {
+        
+        flex-direction: column;
+        
+    }
+    
+    .left,
+    .right {
+        
+        width: 100%;
+        
+    }
+    
+    .card {
+        
+        width: 90%;
+        
+        float: none;
+        
+        margin: auto;
+        margin-bottom: 20px;
+        
+    }
+    
+    .form-box {
+        
+        width: 90%;
+        
+    }
+    
+}
